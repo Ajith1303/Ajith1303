@@ -10,7 +10,7 @@
 
 ###  About Me
 
-I’m a student and aspiring software developer who enjoys learning, building, and solving problems through technology. My goal is to continuously improve my skills, create meaningful projects, and build a successful career in software development. Above all, I work hard to make my parents proud and turn my ambitions into reality.
+I’m a student and aspiring software developer who enjoys learning, building, and solving problems through technology. My goal is to continuously improve my skills, create meaningful projects, and build a successful career in software development. Above all, I work hard to make my parents proud and turn my ambitions into reality...
 
 ###  Tech Stack
 
