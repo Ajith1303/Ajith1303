@@ -7,6 +7,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?&weight=600&size=26&pause=1000&color=a6d3ae&center=true&vCenter=true&width=900&height=44&lines=Aspiring%20Software%20Developer%20%7C%20Turning%20dreams%20into%20achievements" alt="Typing headlines" />
 </p>
+<img src="https://www.google.com/search?tbnid=2VgKRitybwuWZM&tbnh=0&tbnw=0&client=ms-android-xiaomi-terr1-rso2&hs=WB0&sca_esv=b7b025c5c44d44e1&cs=1&sxsrf=APpeQnsAI4NKrJBzIo3CRaKjOXAe5DXVUg:1785157786636&udm=2&tbs=rimg:CdlYCkYrcm8LYcNQPMwJnGFp4AIA&q=tanjiro+imag&sa=X&ved=2ahUKEwibxvT99vKVAxVhaHADHT7bI70QuIIBegQIGRAA&biw=392&bih=794&dpr=2.75" alt="Tanjiro" style="width:100%; height:auto; object-fit:contain;">
 
 ###  About Me
 
